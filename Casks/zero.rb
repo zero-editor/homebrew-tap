@@ -1,6 +1,6 @@
 cask "zero" do
-  version "0.62.1"
-  sha256 "347deae566094097c935ce4c92b02b096601cf74ad9adda529f78481fca6db4d"
+  version "0.62.2"
+  sha256 "588a2629cc22fbbc36d3bc03e2b4f200abbce91753002f87689a8c38a8aa1c2f"
 
   url "https://github.com/zero-editor/zero/releases/download/v#{version}/zero_aarch64.dmg"
   name "zero"
